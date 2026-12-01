@@ -2,6 +2,8 @@
 title: Holy Trinity South Kensington
 ---
 
+![Holy Trinity](images/logo.png){: .logo}
+
 # Holy Trinity South Kensington
 
 A short sentence or two about the church and who you are.
