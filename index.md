@@ -6,7 +6,7 @@ title: Holy Trinity South Kensington
 
 A short sentence or two about the church and who you are.
 
-## Our Services
+## Our Regular Services
 
 - **Sunday:**{: .accent} 11:00 Parish Communion
 - **Wednesday:** 10:30 Said Eucharist
