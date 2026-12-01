@@ -2,7 +2,7 @@
 title: Holy Trinity South Kensington
 ---
 
-![Holy Trinity](images/logo.jpg){: .logo}
+![Holy Trinity](/images/logo.jpg){: .logo}
 
 # Holy Trinity South Kensington
 
@@ -26,3 +26,6 @@ Revd Jane Smith — [office@stmarys.example](mailto:office@stmarys.example) — 
 ## About us
 
 A paragraph about the congregation, history, groups, etc.
+
+Holy Trinity, Prince Consort Road, London SW7
+{: .footer}
