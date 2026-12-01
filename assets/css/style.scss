@@ -48,23 +48,32 @@ body {
 /* Red accent for key words */
 .markdown-body .accent { color: $red; }
 
-/* Centred logo at the top */
-.markdown-body .logo {
-  display: block;
-  max-width: 320px;
-  margin: 0 auto 24px;
-}
-
 /* Images fill the column */
 .markdown-body img { max-width: 100%; }
 
-/* Small grey footer */
-.markdown-body .footer {
-  margin-top: 40px;
+/* Logo above the column */
+.site-header {
   text-align: center;
-  font-size: 80%;
+  padding: 2rem 20px 0;
+}
+.site-header .logo {
+  width: 100%;
+  max-width: 320px;
+}
+
+/* Footer below the column */
+.site-footer {
+  max-width: 600px;
+  margin: 0 auto 2rem;
+  padding: 20px 20px 0;
+  border-top: 1px solid #e5e5e5;
+  text-align: center;
+  font-family: Georgia, serif;
+  font-size: 13px;
   color: #666;
 }
+.site-footer p { margin: 0 0 6px; }
+.site-footer a { color: #666; }
 
 /* Less padding on phones */
 @media (max-width: 640px) {
