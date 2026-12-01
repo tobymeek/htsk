@@ -75,7 +75,15 @@ body {
 .site-footer p { margin: 0 0 6px; }
 .site-footer a { color: #666; }
 
-/* Less padding on phones */
+/* Phones: keep text off the screen edges */
 @media (max-width: 640px) {
-  .markdown-body { margin: 0 !important; padding: 20px !important; }
+  .markdown-body {
+    margin: 1rem auto !important;
+    padding: 0 24px !important;
+  }
+  .site-header,
+  .site-footer {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
 }
