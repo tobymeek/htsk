@@ -1,0 +1,72 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+$navy:   #1e2452;
+$indigo: #363d74;
+$red:    #d4252c;
+$text:   #333333;
+
+/* Grey page, white centred card with navy top stripe */
+body {
+  background: #f4f4f5;
+}
+.markdown-body {
+  max-width: 600px;
+  margin: 2rem auto !important;
+  padding: 30px !important;
+  background: #fff;
+  border-top: 5px solid $navy;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 16px;
+  line-height: 1.618;
+  color: $text;
+}
+
+/* Headings: light, indigo, no Primer underline */
+.markdown-body h1,
+.markdown-body h2,
+.markdown-body h3 {
+  font-family: Georgia, serif;
+  font-weight: normal;
+  color: $indigo;
+  border-bottom: none;
+  padding-bottom: 0;
+  line-height: 1.618;
+}
+.markdown-body h1 { font-size: 28px; margin-top: 0; }
+.markdown-body h2 { font-size: 20px; margin: 30px 0 15px; }
+.markdown-body h3 { font-size: 17px; margin: 20px 0 10px; }
+
+.markdown-body p { margin: 0 0 12px; }
+
+/* Links in the indigo rather than GitHub blue */
+.markdown-body a { color: $indigo; text-decoration: underline; }
+.markdown-body a:hover { color: $navy; }
+
+/* Red accent for key words */
+.markdown-body .accent { color: $red; }
+
+/* Centred logo at the top */
+.markdown-body .logo {
+  display: block;
+  max-width: 320px;
+  margin: 0 auto 24px;
+}
+
+/* Images fill the column */
+.markdown-body img { max-width: 100%; }
+
+/* Small grey footer */
+.markdown-body .footer {
+  margin-top: 40px;
+  text-align: center;
+  font-size: 80%;
+  color: #666;
+}
+
+/* Less padding on phones */
+@media (max-width: 640px) {
+  .markdown-body { margin: 0 !important; padding: 20px !important; }
+}
