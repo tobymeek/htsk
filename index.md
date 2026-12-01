@@ -2,7 +2,7 @@
 title: Holy Trinity South Kensington
 ---
 
-![Holy Trinity](images/logo.png){: .logo}
+![Holy Trinity](images/logo.jpg){: .logo}
 
 # Holy Trinity South Kensington
 
