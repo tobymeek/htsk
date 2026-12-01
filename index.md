@@ -1,5 +1,5 @@
 ---
-title: Welcome
+title: Holy Trinity South Kensington
 ---
 
 # Holy Trinity South Kensington
