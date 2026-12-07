@@ -22,7 +22,7 @@ Alongside our regular services, we host **a rich programme of concerts** and spe
 
 You can find out more about these events on our [A Church Near You page](https://www.achurchnearyou.com/church/15765/).
 
-## Booking Our Space
+## Booking Our Church
 
 Our beautiful church building is available for hire for a wide variety of events.
 
