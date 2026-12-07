@@ -29,7 +29,7 @@ Our beautiful church building is available for hire for a wide variety of events
 More information can be found on [our booking page](https://v2.hallmaster.co.uk/Diary/MainPanel/12861?dm=true&ls=2).
 
 ![The nave of Holy Trinity South Kensington](images/interior2.jpg){: .crop}
-*Photo by [David Iliff](https://commons.wikimedia.org/wiki/File:Holy_Trinity_Church_Interior_1,_South_Kensington,_London,_UK_-_Diliff.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)*
+*Photo by [David Iliff](https://commons.wikimedia.org/wiki/File:Holy_Trinity_Church_Interior_1,_South_Kensington,_London,_UK_-_Diliff.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), cropped*
 
 ## Find Us
 
