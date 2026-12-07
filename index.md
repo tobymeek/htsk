@@ -9,8 +9,11 @@ A very warm welcome to *Holy Trinity South Kensington*, a peaceful Christian com
 ## Our Regular Services
 
 - **Sunday:**{: .accent} 11:00 Choral Holy Communion
+
     A traditional Book of Common Prayer service, *followed by refreshments.* On the second Sunday of the month, we have a service of Choral Matins, followed by a shortened Holy Communion.
+
 - **Wednesday:** 13:10 Lunchtime Holy Communion
+
     A peaceful and intimate service of Holy Communion according to Common Worship. This service lasts approximately 30 minutes to fit within a lunch hour.
 
 ## What's On
