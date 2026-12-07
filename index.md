@@ -4,7 +4,7 @@ title: Holy Trinity South Kensington
 
 # Welcome
 
-A very warm welcome to *Holy Trinity South Kensington*, a peaceful Christian community in West London's cultural heart.
+A very warm welcome to *Holy Trinity South Kensington*, a peaceful Christian community at the heart of Albertopolis.
 
 ## Our Regular Services
 
