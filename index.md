@@ -12,13 +12,13 @@ A very warm welcome to *Holy Trinity South Kensington*, a peaceful Christian com
 
     A traditional Book of Common Prayer service, *followed by refreshments.* On the second Sunday of the month, we have a service of Choral Matins, followed by a shortened Holy Communion.
 
-- **Wednesday:** 13:10 Lunchtime Holy Communion
+- **Wednesday:**{: .accent} 13:10 Lunchtime Holy Communion
 
     A peaceful and intimate service of Holy Communion according to Common Worship. This service lasts approximately 30 minutes to fit within a lunch hour.
 
 ## What's On
 
-In addition to our regular services, we have a rich program of concerts and special services featuring musicians from Imperial College, the Royal College of Music, and many more.
+In addition to our regular services, we have a rich programme of concerts and special services featuring musicians from Imperial College, the Royal College of Music, and many more.
 
 You can find out more about these events on our [A Church Near You Page](https://www.achurchnearyou.com/church/15765/).
 
@@ -38,7 +38,7 @@ Holy Trinity with All Saints, Prince Consort Road, South Kensington, London, SW7
 
 We share our Priest-in-Charge, The Reverend Canon Alan Gyle, with St Paul's Knightsbridge.
 
-Information about St Paul's Knightsbrige is available [on the St Paul's Knightsbridge website](https://spkb.org).
+Information about St Paul's Knightsbridge is available [on the St Paul's Knightsbridge website](https://spkb.org).
 
 ## Get in Touch
 
