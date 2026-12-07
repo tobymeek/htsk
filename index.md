@@ -43,6 +43,6 @@ Holy Trinity with All Saints, Prince Consort Road, South Kensington, London, SW7
 
 The Reverend Canon Alan Gyle — [alan@spkb.org](mailto:alan@spkb.org)
 
-We share our Priest-in-Charge, The Reverend Canon Alan Gyle, with St Paul's Knightsbridge.
+We share our Priest-in-Charge with St Paul's Knightsbridge.
 
 [Visit the St Paul's Knightsbridge website](https://spkb.org)
