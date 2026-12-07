@@ -20,7 +20,7 @@ A very warm welcome to *Holy Trinity South Kensington*, a peaceful Christian com
 
 In addition to our regular services, we have a rich programme of concerts and special services featuring musicians from Imperial College, the Royal College of Music, and many more.
 
-You can find out more about these events on our [A Church Near You Page](https://www.achurchnearyou.com/church/15765/).
+You can find out more about these events on our [A Church Near You page](https://www.achurchnearyou.com/church/15765/).
 
 ## Booking Our Space
 
