@@ -20,13 +20,13 @@ A very warm welcome to *Holy Trinity South Kensington*, a peaceful Christian com
 
 Alongside our regular services, we host **a rich programme of concerts** and special services, featuring musicians from Imperial College, the Royal College of Music and beyond.
 
-You can find out more about these events on our [A Church Near You page](https://www.achurchnearyou.com/church/15765/).
+You can find out more about these events on our [A Church Near You page](https://www.achurchnearyou.com/church/15765/){:target="_blank" rel="noopener"}.
 
 ## Booking Our Church
 
 Our beautiful church building is available for hire for a wide variety of events.
 
-More information can be found on [our booking page](https://v2.hallmaster.co.uk/Diary/MainPanel/12861?dm=true&ls=2).
+More information can be found on [our booking page](https://v2.hallmaster.co.uk/Diary/MainPanel/12861?dm=true&ls=2){:target="_blank" rel="noopener"}.
 
 ![The nave of Holy Trinity South Kensington](images/interior2.jpg){: .crop}
 *Photo by [David Iliff](https://commons.wikimedia.org/wiki/File:Holy_Trinity_Church_Interior_1,_South_Kensington,_London,_UK_-_Diliff.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), cropped*
@@ -43,4 +43,4 @@ The Reverend Canon Alan Gyle — [alan@spkb.org](mailto:alan@spkb.org)
 
 We share our Priest-in-Charge with St Paul's Knightsbridge.
 
-[Visit the St Paul's Knightsbridge website](https://spkb.org)
+[Visit the St Paul's Knightsbridge website](https://spkb.org){:target="_blank" rel="noopener"}
